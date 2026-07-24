@@ -1,0 +1,13 @@
+# Docker 构建忽略文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.gitignore
+output/
+*.png
+.ipynb_checkpoints/
+.env
+venv/
+.venv/

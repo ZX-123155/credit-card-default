@@ -1,0 +1,22 @@
+{
+  "model_type": "RandomForestClassifier",
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 10,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "metrics": {
+    "auc": 0.7746,
+    "f1": 0.5299
+  },
+  "feature_engineering": [
+    "EDUCATION: 0/4/5/6 -> 4",
+    "MARRIAGE: 0 -> 3",
+    "PAY_1~6: negative -> 0",
+    "11 derived features"
+  ],
+  "train_samples": 24000,
+  "test_samples": 6000,
+  "sklearn_version": "1.7.2"
+}

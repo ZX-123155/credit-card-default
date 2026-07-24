@@ -1,0 +1,19 @@
+# docker-compose.yml — 一键启动信用卡违约预测 API
+# 使用: docker-compose up --build
+
+version: "3.8"
+
+services:
+  credit-api:
+    build: .
+    container_name: credit-default-api
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

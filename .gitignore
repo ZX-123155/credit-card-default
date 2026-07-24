@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 输出
+output/
+*.png
+
+# Docker
+.docker
+
+# 环境变量
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
